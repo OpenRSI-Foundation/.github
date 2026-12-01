@@ -5,7 +5,8 @@ Website: **[openrsi.foundation](https://openrsi.foundation/)**
 
 ### OpenRSI Index
 
-Tracking progress toward recursive self-improvement. [Website](https://index.openrsi.foundation/index.html) ·
+Open research tasks for recursive self-improvement across AI research (pre-training, post-training, robotics,
+agents, AI systems, scientific ML) and RSI Harness, the engine that runs them. [Website](https://index.openrsi.foundation/index.html) ·
 [GitHub](https://github.com/OpenRSI-Foundation/OpenRSI-Index)
 
 ### OpenRSI-Physics
