@@ -26,4 +26,3 @@ the best published result. [Website](https://openrsi.foundation/openrsi-physics/
 
 - [OpenRSI-AI-Infra-Bench](https://github.com/OpenRSI-Foundation/OpenRSI-AI-Infra-Bench): a benchmark for coding agents that optimize AI serving systems (SGLang-Omni)
 - [OpenRSI-Index-SGLang-Omni](https://github.com/OpenRSI-Foundation/OpenRSI-Index-SGLang-Omni): Harbor GPU serving optimization benchmarks for OpenRSI Index
-- [Agent4Sci-RSI-Harbor](https://github.com/OpenRSI-Foundation/Agent4Sci-RSI-Harbor): Agent4Sci scientific tasks packaged as Harbor tasks for RSI-Harness
