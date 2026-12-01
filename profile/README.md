@@ -11,7 +11,7 @@ agents, AI systems, scientific ML) and RSI Harness, the engine that runs them. [
 
 ### OpenRSI-Physics
 
-AI agents attack open problems in physics on their own, and a program or proof assistant checks every answer against
+AI agents take on open problems in physics on their own, and a program or proof assistant checks every answer against
 the best published result. [Website](https://openrsi.foundation/openrsi-physics/)
 
 | Project | What it is | Where |
