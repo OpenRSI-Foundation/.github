@@ -31,4 +31,4 @@ budgets, verified by a sealed judge across quality, latency, streaming, and inte
 | Component | What it is | Where |
 |---|---|---|
 | **AI-Infra-Bench** | 8 dual-mode speech serving tasks (5 TTS, 3 ASR / diarization) across 7 model families; leaderboard of 6 models over 48 twenty-four-hour runs and 14 PRs merged upstream | [Website & Leaderboard](https://openrsi.foundation/OpenRSI-AI-Infra-Bench/#leaderboard) · [GitHub](https://github.com/OpenRSI-Foundation/OpenRSI-AI-Infra-Bench) · [Blog](https://index.openrsi.foundation/blog/2026/openrsi-sglang-omni/) |
-| **Open trajectories** | all 48 full single-agent runs (transcripts, judge reports, and 24h cutoff audit) | [Hugging Face: OpenRSI-Index-Logs](https://huggingface.co/datasets/OpenRSI-Foundation/OpenRSI-Index-Logs/tree/main/sglang-omni) · [RSI Logs Viewer](https://index.openrsi.foundation/logs/) |
+| **Open trajectories** | all 48 full single-agent runs (transcripts, judge reports, and 24h cutoff audit) | [Hugging Face: OpenRSI-AI-Infra-Bench-Logs](https://huggingface.co/datasets/OpenRSI-Foundation/OpenRSI-AI-Infra-Bench-Logs) · [RSI Logs Viewer](https://index.openrsi.foundation/logs/) |
