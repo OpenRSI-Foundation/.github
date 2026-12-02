@@ -22,6 +22,13 @@ the best published result. [Website](https://openrsi.foundation/openrsi-physics/
 | Website source | the OpenRSI-Physics site | [GitHub](https://github.com/OpenRSI-Foundation/openrsi-physics) |
 | Run logs and problem packages | all leaderboard run logs; gated problem packages | [Hugging Face: OpenPhysics-Bench](https://huggingface.co/OpenPhysics-Bench) |
 
-### More public projects
+### OpenRSI AI-Infra-Bench
 
-- [OpenRSI-AI-Infra-Bench](https://github.com/OpenRSI-Foundation/OpenRSI-AI-Infra-Bench): a benchmark for coding agents that optimize AI serving systems (SGLang-Omni)
+Autonomous coding agents optimize real-world AI serving systems (SGLang-Omni) under fixed 1× H100 GPU and 24-hour
+budgets, verified by a sealed judge across quality, latency, streaming, and integrity gates.
+[Website](https://openrsi.foundation/OpenRSI-AI-Infra-Bench/)
+
+| Component | What it is | Where |
+|---|---|---|
+| **AI-Infra-Bench** | 8 dual-mode speech serving tasks (5 TTS, 3 ASR / diarization) across 7 model families; leaderboard of 6 models over 48 twenty-four-hour runs and 14 PRs merged upstream | [Website & Leaderboard](https://openrsi.foundation/OpenRSI-AI-Infra-Bench/#leaderboard) · [GitHub](https://github.com/OpenRSI-Foundation/OpenRSI-AI-Infra-Bench) · [Blog](https://index.openrsi.foundation/blog/2026/openrsi-sglang-omni/) |
+| **Open trajectories** | all 48 full single-agent runs (transcripts, judge reports, and 24h cutoff audit) | [Hugging Face: OpenRSI-Index-Logs](https://huggingface.co/datasets/OpenRSI-Foundation/OpenRSI-Index-Logs/tree/main/sglang-omni) · [RSI Logs Viewer](https://index.openrsi.foundation/logs/) |
