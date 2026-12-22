@@ -11,14 +11,15 @@ agents, AI systems, scientific ML) and RSI Harness, the engine that runs them. [
 
 ### OpenRSI-Physics
 
-AI agents take on open problems in physics on their own, and a program or proof assistant checks every answer against
-the best published result. [Website](https://openrsi.foundation/openrsi-physics/)
+Recursive self-improvement needs open problems with checkable progress. OpenRSI-Physics builds them for science, from
+quantum physics and cosmology to fluids, materials, physical chemistry and biophysics. AI agents and people solve them,
+and each verified result becomes the starting point for the next. [Website](https://openrsi.foundation/openrsi-physics/)
 
 | Project | What it is | Where |
 |---|---|---|
 | **OpenPhysics-Bench** | 50 open problems in physics for autonomous AI agents; leaderboard of 23 models over 1,350 six-hour runs | [Leaderboard](https://openrsi.foundation/openrsi-physics/#leaderboard) · [GitHub](https://github.com/OpenRSI-Foundation/openphysics-bench) · [Hugging Face](https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench) |
 | **Discoveries** | results found by agents that go beyond the published literature, each with a grade and a verification status | [Discoveries](https://openrsi.foundation/openrsi-physics/#discoveries) |
-| **Physics Commons** | an open, growing collection of unsolved problems in physics: propose a problem, submit a solution, review a result | [Problems](https://openrsi.foundation/openrsi-physics/#commons) · [GitHub](https://github.com/OpenRSI-Foundation/physics-commons) · [Hugging Face](https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks) |
+| **Physics Commons** | an open, growing collection of unsolved problems across the physical sciences: propose a problem, submit a solution, review a result | [Problems](https://openrsi.foundation/openrsi-physics/#commons) · [GitHub](https://github.com/OpenRSI-Foundation/physics-commons) · [Hugging Face](https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks) |
 | Website source | the OpenRSI-Physics site | [GitHub](https://github.com/OpenRSI-Foundation/openrsi-physics) |
 | Run logs and problem packages | all leaderboard run logs; gated problem packages | [Hugging Face: OpenPhysics-Bench](https://huggingface.co/OpenPhysics-Bench) |
 
