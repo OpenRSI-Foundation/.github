@@ -17,7 +17,7 @@ and each verified result becomes the starting point for the next. [Website](http
 
 | Project | What it is | Where |
 |---|---|---|
-| **OpenPhysics-Bench** | 50 open problems in physics for autonomous AI agents; leaderboard of 23 models over 1,350 six-hour runs | [Leaderboard](https://openrsi.foundation/openrsi-physics/#leaderboard) · [GitHub](https://github.com/OpenRSI-Foundation/openphysics-bench) · [Hugging Face](https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench) |
+| **OpenPhysics-Bench** | 50 open problems in physics for autonomous AI agents; leaderboard of 24 models over 1,400 six-hour runs | [Leaderboard](https://openrsi.foundation/openrsi-physics/#leaderboard) · [GitHub](https://github.com/OpenRSI-Foundation/openphysics-bench) · [Hugging Face](https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench) |
 | **Discoveries** | results found by agents that go beyond the published literature, each with a grade and a verification status | [Discoveries](https://openrsi.foundation/openrsi-physics/#discoveries) |
 | **Physics Commons** | an open, growing collection of unsolved problems across the physical sciences: propose a problem, submit a solution, review a result | [Problems](https://openrsi.foundation/openrsi-physics/#commons) · [GitHub](https://github.com/OpenRSI-Foundation/physics-commons) · [Hugging Face](https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks) |
 | Website source | the OpenRSI-Physics site | [GitHub](https://github.com/OpenRSI-Foundation/openrsi-physics) |
